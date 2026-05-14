@@ -1,16 +1,91 @@
-## Hi there 👋
+# Alexis García Ruiz — Desarrollador Full Stack
 
-<!--
-**AlexisGR-isc/AlexisGR-isc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📍 Chiapas, México &nbsp;·&nbsp; 🟢 Disponible para proyectos
 
-Here are some ideas to get you started:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alexis_García-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexis-gr/)
+[![Email](https://img.shields.io/badge/Email-isc.alexisgr@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:isc.alexisgr@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 Sobre mí
+
+Desarrollador Full Stack con 6 años de experiencia construyendo plataformas de alto tráfico, integraciones de terceros y soluciones para gobierno federal, sector financiero y logística.
+
+Me especializo en **arquitectura de APIs en Laravel**, interfaces reactivas con **Vue.js** y aplicaciones móviles con **Flutter**. He trabajado en sistemas con más de 279,000 usuarios registrados, pipelines de datos a escala y módulos de seguridad activa con detección de fraude.
+
+A lo largo de mi carrera he asumido roles técnicos y de liderazgo: desde el diseño de base de datos y la arquitectura del sistema hasta el despliegue en producción y la capacitación de equipos. Combino visión técnica con enfoque de negocio.
+
+> La mayoría de mis proyectos son confidenciales por acuerdo con los clientes. En lugar de código, publico **casos de estudio** con arquitectura, decisiones técnicas e impacto medible. 🔒
+
+---
+
+## 🛠️ Stack Tecnológico
+
+**Backend**
+
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat&logo=dotnet&logoColor=white)
+
+**Frontend**
+
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
+![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00DC82?style=flat&logo=nuxtdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+
+**Mobile**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+
+**Bases de Datos**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat&logo=googlebigquery&logoColor=white)
+
+**Infraestructura & DevOps**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+
+**IA / Seguridad**
+
+![OpenAI](https://img.shields.io/badge/LLMs_Fine--tuning-412991?style=flat&logo=openai&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat&logo=portswigger&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-004170?style=flat)
+
+---
+
+## 🚀 Proyectos Destacados
+
+| Proyecto | Descripción | Stack | Código |
+|---|---|---|---|
+| **YoLoEnvío** | Plataforma de logística con +279K usuarios. Integración multi-paquetería, detección de fraude, pipeline de datos con HubSpot | Laravel · Vue.js · MySQL · BigQuery · AWS | 🔒 Confidencial |
+| **CONAGUA** | Sitio oficial y módulo administrativo con gestión de estadísticas, metas e indicadores institucionales | Laravel · Vue.js | 🔒 Confidencial |
+| **CICM–SESNA** | API completa de gestión estadística institucional, reemplazando WordPress con backend robusto en Laravel | Laravel · MySQL | 🔒 Confidencial |
+| **IFDP** | API y módulos frontend para el sitio oficial del Instituto Federal de Defensoría Pública | ASP.NET Core · Vue.js | 🔒 Confidencial |
+| **CrediBox** | Plataforma de créditos financieros para bancos (Banregio, Afirme). Migración Vue.js → Nuxt.js | Laravel · Nuxt.js · SQL Server | 🔒 Confidencial |
+| **Tendly** | App móvil para emprendedores: inventario, pedidos, catálogo y estadísticas (en desarrollo ~40%) | Flutter · Supabase · SQLite | 🚧 En desarrollo |
+
+---
+
+## 🌱 Aprendiendo actualmente
+
+- Arquitectura serverless con Supabase Edge Functions
+- Patrones avanzados de estado en Flutter con Riverpod 2.x
+- Fine-tuning y vectorización semántica de LLMs para productos propios
+
+---
+
+## 📊 Stats
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AlexisGR-isc&layout=compact&theme=default&hide_border=true&langs_count=8)
+
+---
+
+<p align="center">
+  <i>Los casos de estudio en este perfil documentan arquitectura, decisiones técnicas e impacto — sin exponer código propietario.</i>
+</p>
