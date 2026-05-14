@@ -67,16 +67,15 @@ A lo largo de mi carrera he asumido roles técnicos y de liderazgo: desde el dis
 ---
 
 ## 🚀 Proyectos Destacados
-
-| Proyecto | Descripción | Stack | Código |
+ 
+| Proyecto | Descripción | Stack | Caso de Estudio |
 |---|---|---|---|
-| **YoLoEnvío** | Plataforma de logística con +279K usuarios. Integración multi-paquetería, detección de fraude, pipeline de datos con HubSpot | Laravel · Vue.js · MySQL · BigQuery · AWS | 🔒 Confidencial |
-| **CONAGUA** | Sitio oficial y módulo administrativo con gestión de estadísticas, metas e indicadores institucionales | Laravel · Vue.js | 🔒 Confidencial |
-| **CICM–SESNA** | API completa de gestión estadística institucional, reemplazando WordPress con backend robusto en Laravel | Laravel · MySQL | 🔒 Confidencial |
-| **IFDP** | API y módulos frontend para el sitio oficial del Instituto Federal de Defensoría Pública | ASP.NET Core · Vue.js | 🔒 Confidencial |
-| **CrediBox** | Plataforma de créditos financieros para bancos (Banregio, Afirme). Migración Vue.js → Nuxt.js | Laravel · Nuxt.js · SQL Server | 🔒 Confidencial |
-| **Tendly** | App móvil para emprendedores: inventario, pedidos, catálogo y estadísticas (en desarrollo ~40%) | Flutter · Supabase · SQLite | 🚧 En desarrollo |
-
+| **YoLoEnvío** | Plataforma de logística con +279K usuarios. Detección de fraude, pipeline de datos, API pública para desarrolladores | Laravel · Blade · MySQL · BigQuery · AWS | [🔒 Ver](https://github.com/AlexisGR-isc/case-study-yoloenvio) |
+| **Gobierno Federal** | CONAGUA, CICM–SESNA, IFDP, PTP Nuevo León y Puebla. Módulos administrativos, APIs institucionales y despliegues en producción | Laravel · ASP.NET Core · Vue.js · MySQL | [🔒 Ver](https://github.com/AlexisGR-isc/case-study-gobierno-federal) |
+| **Aryy** | Plataforma médica estilo Doctoralia con historial clínico y contenido publicitario. Lideré el proyecto desde cero como Tech Lead y PM | Laravel · Vue.js · Flutter · TensorFlow | [🔒 Ver](https://github.com/AlexisGR-isc/case-study-aryy) |
+| **Plataforma de créditos** | Sistema de gestión de créditos para Banregio y Afirme. Migración frontend Vue.js a Nuxt.js | Laravel · Nuxt.js · SQL Server | [🔒 Ver](https://github.com/AlexisGR-isc/case-study-credibox) |
+| **Tendly** | App móvil para pequeños negocios: inventario, pedidos, catálogo y estadísticas (en desarrollo ~40%) | Flutter · Supabase · SQLite | [🚧 Ver](https://github.com/AlexisGR-isc/tendly) |
+ 
 ---
 
 ## 🌱 Aprendiendo actualmente
