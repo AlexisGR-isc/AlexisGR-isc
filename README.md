@@ -72,7 +72,7 @@ A lo largo de mi carrera he asumido roles técnicos y de liderazgo: desde el dis
  
 | Proyecto | Descripción | Stack | Caso de Estudio |
 |---|---|---|---|
-| **YoLoEnvío** | Plataforma de logística con +279K usuarios. Detección de fraude, pipeline de datos, API pública para desarrolladores | Laravel · Blade · MySQL · BigQuery · AWS | [🔒 Ver](https://github.com/AlexisGR-isc/case-study-yoloenvio) |
+| **Plataforma de Guías de Envío** | Plataforma de logística con +279K usuarios. Detección de fraude, pipeline de datos, API pública para desarrolladores | Laravel · Blade · MySQL · BigQuery · AWS | [🔒 Ver](https://github.com/AlexisGR-isc/case-study-plataforma-envios) |
 | **Gobierno Federal** | CONAGUA, CICM–SESNA, IFDP, PTP Nuevo León y Puebla. Módulos administrativos, APIs institucionales y despliegues en producción | Laravel · ASP.NET Core · Vue.js · MySQL | [🔒 Ver](https://github.com/AlexisGR-isc/case-study-gobierno-federal) |
 | **Aryy** | Plataforma médica estilo Doctoralia con historial clínico y contenido publicitario. Lideré el proyecto desde cero como Tech Lead y PM | Laravel · Vue.js · Flutter · TensorFlow | [🔒 Ver](https://github.com/AlexisGR-isc/case-study-aryy) |
 | **Plataforma de créditos** | Sistema de gestión de créditos para Banregio y Afirme. Migración frontend Vue.js a Nuxt.js | Laravel · Nuxt.js · SQL Server | [🔒 Ver](https://github.com/AlexisGR-isc/case-study-credibox) |
